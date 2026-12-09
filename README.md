@@ -1,51 +1,76 @@
-# Personal Portfolio Website
+Samarth Singh | Data Analytics & Machine Learning Portfolio
 
-A modern portfolio website built to showcase my Data Analytics projects, technical skills, and professional experience.
+A personal portfolio showcasing my work in Data Analytics, Machine Learning, and Business Intelligence. I focus on transforming raw data into meaningful insights, building predictive models, and developing data-driven solutions to real-world business problems.
 
-![Portfolio Preview](./Images/hero_page_ss.png)
+🌐 Live Portfolio: Visit My Portfolio
 
-## About
+📸 Portfolio Preview
 
-This portfolio serves as a central hub for my analytics work, including projects focused on:
+!Portfolio Preview
 
-- A/B Testing & Conversion Optimization
-- Customer Segmentation using RFM Analysis
-- E-Commerce Sales Analytics
-- Customer Churn Analysis
-- Data Visualization & Business Insights
+👨‍💻 About Me
 
-The website also provides access to my resume, GitHub repositories, and professional profiles.
+Hi, I'm Samarth Singh, a Computer Science graduate passionate about Data Analytics, Machine Learning, and solving business problems through data.
 
-## Tech Stack
+I have worked on end-to-end analytics and machine learning projects involving data cleaning, exploratory data analysis (EDA), statistical testing, feature engineering, predictive modelling, and data visualization.
 
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Design
-- Git & GitHub
-- Netlify (Deployment)
+My work includes analysing 290K+ records, developing machine learning models, and deploying an ML application using FastAPI and Streamlit.
 
-## Features
+I'm currently looking for opportunities in Data Analytics and entry-level analyst roles where I can apply my technical skills to solve real-world problems.
 
-- Responsive design for desktop and mobile devices
-- Interactive project showcase
-- Resume download functionality
-- Direct links to GitHub repositories
-- Professional experience and skills section
-- Contact and social profile integration
+📊 Portfolio Highlights
+📈 290K+ records analysed across multiple datasets.
+📂 8 projects covering Data Analytics and Machine Learning.
+🤖 3 machine learning projects involving regression, classification, and forecasting.
+🚀 1 deployed ML application using FastAPI and Streamlit.
+☁️ Hands-on experience with AWS S3 and Athena.
+🛠️ Technical Skills
+Programming & Data Analysis: Python, SQL, Pandas, NumPy, Data Cleaning, EDA, Feature Engineering
+Data Visualization & BI: Power BI, Excel, Matplotlib, Seaborn
+Machine Learning: Scikit-learn, XGBoost, Regression, Classification, Model Evaluation, SMOTE, SHAP, Hyperparameter Tuning
+Cloud & Deployment: AWS S3, AWS Athena, FastAPI, Streamlit, Render
+Development Tools: Git, GitHub, VS Code, Jupyter Notebook, HTML5, CSS3, JavaScript
+🚀 Featured Projects
+Project	Key Highlights
+Customer Churn Prediction	XGBoost, SMOTE, SHAP, FastAPI and Streamlit
+Laptop Price Prediction	Regression modelling and feature engineering across 3,918 records
+E-Commerce Sales Forecasting	Time-series features and regression modelling
+AWS E-Commerce Analytics Pipeline	AWS S3, Athena, SQL and Power BI
+Landing Page A/B Testing	Statistical hypothesis testing on 294K+ users
+Customer Segmentation	RFM analysis on 250K+ transactions
+E-Commerce Sales Analysis	Sales trends, KPIs and category-level insights
+Customer Churn Analysis	Customer behaviour and churn pattern analysis
 
-## Live Portfolio
+Each project focuses on understanding a business problem, analysing data, identifying meaningful patterns, and communicating actionable insights.
 
-Portfolio: https://samarthsinghportfolio.netlify.app/
+✨ Website Features
+Responsive design for desktop, tablet, and mobile devices.
+Interactive project showcase with detailed project insights.
+Dedicated technical skills and professional experience sections.
+Resume download functionality.
+Direct links to GitHub project repositories.
+Contact form and professional social profile integration.
+Live machine learning project demonstration.
+💻 Website Tech Stack
+HTML5
+CSS3
+JavaScript
+Responsive Web Design
+Git & GitHub
+Netlify (Deployment)
+🌐 Explore My Portfolio
 
-## Contact
+Visit My Live Portfolio
 
-LinkedIn: https://www.linkedin.com/in/samarthsinghofficial
+Explore my projects, technical skills, professional experience, achievements, and resume.
 
+📬 Connect With Me
+LinkedIn: Samarth Singh
+GitHub: OfficialSamarthsingh
 Email: OfficialSamarthsingh@gmail.com
-
-Author
+Portfolio: Live Website
 
 Samarth Singh
+Data Analyst | Machine Learning Enthusiast | Computer Science Graduate
 
-Aspiring Data Analyst focused on transforming data into actionable business insights through analytics, visualization, and statistical methods.
+Turning data into insights and insights into meaningful business decisions.
