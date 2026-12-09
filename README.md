@@ -34,11 +34,11 @@ The website also provides access to my resume, GitHub repositories, and professi
 - Professional experience and skills section
 - Contact and social profile integration
 
-## Live Portfolio
+## Live Portfolio-
 
 Portfolio: https://samarthsinghportfolio.netlify.app/
 
-Contact
+## Contact-
 
 LinkedIn: https://www.linkedin.com/in/samarthsinghofficial
 
