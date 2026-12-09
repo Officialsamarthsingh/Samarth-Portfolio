@@ -4,13 +4,13 @@ A personal portfolio showcasing my work in **Data Analytics, Machine Learning, a
 
 🌐 **Live Portfolio:** [Visit My Portfolio](https://samarthsinghportfolio.netlify.app/)
 
-## 📸 Portfolio Preview
+## Portfolio Preview
 
 ![Portfolio Preview](./Images/hero_page_ss.png)
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 Hi, I'm **Samarth Singh**, a Computer Science graduate passionate about Data Analytics, Machine Learning, and solving business problems through data.
 
@@ -20,15 +20,15 @@ My work includes analysing **290K+ records**, developing machine learning models
 
 I'm currently looking for opportunities in **Data Analytics and entry-level analyst roles** where I can apply my technical skills to solve real-world problems.
 
-## 📊 Portfolio Highlights
+## Portfolio Highlights
 
-- 📈 **290K+** records analysed across multiple datasets.
-- 📂 **8 projects** covering Data Analytics and Machine Learning.
-- 🤖 **3 machine learning projects** involving regression, classification, and forecasting.
-- 🚀 **1 deployed ML application** using FastAPI and Streamlit.
+- **290K+** records analysed across multiple datasets.
+- **8 projects** covering Data Analytics and Machine Learning.
+- **3 machine learning projects** involving regression, classification, and forecasting.
+- **1 deployed ML application** using FastAPI and Streamlit.
 - ☁️ Hands-on experience with AWS S3 and Athena.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 - **Programming & Data Analysis:** Python, SQL, Pandas, NumPy, Data Cleaning, EDA, Feature Engineering
 - **Data Visualization & BI:** Power BI, Excel, Matplotlib, Seaborn
@@ -36,7 +36,7 @@ I'm currently looking for opportunities in **Data Analytics and entry-level anal
 - **Cloud & Deployment:** AWS S3, AWS Athena, FastAPI, Streamlit, Render
 - **Development Tools:** Git, GitHub, VS Code, Jupyter Notebook, HTML5, CSS3, JavaScript
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Key Highlights |
 |---|---|
@@ -51,7 +51,7 @@ I'm currently looking for opportunities in **Data Analytics and entry-level anal
 
 Each project focuses on understanding a business problem, analysing data, identifying meaningful patterns, and communicating actionable insights.
 
-## ✨ Website Features
+## Website Features
 
 - Responsive design for desktop, tablet, and mobile devices.
 - Interactive project showcase with detailed project insights.
@@ -61,7 +61,7 @@ Each project focuses on understanding a business problem, analysing data, identi
 - Contact form and professional social profile integration.
 - Live machine learning project demonstration.
 
-## 💻 Website Tech Stack
+## Website Tech Stack
 
 - HTML5
 - CSS3
@@ -76,7 +76,7 @@ Each project focuses on understanding a business problem, analysing data, identi
 
 Explore my projects, technical skills, professional experience, achievements, and resume.
 
-## 📬 Connect With Me
+## Connect With Me
 
 - **LinkedIn:** [Samarth Singh](https://www.linkedin.com/in/samarthsinghofficial)
 - **GitHub:** [OfficialSamarthsingh](https://github.com/OfficialSamarthsingh)
