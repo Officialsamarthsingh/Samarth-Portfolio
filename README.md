@@ -2,7 +2,7 @@
 
 A modern portfolio website built to showcase my Data Analytics projects, technical skills, and professional experience.
 
-![Portfolio Preview](./Images/portfolio_preview01.jpg)
+![Portfolio Preview](./Images/hero_page_ss.png)
 
 ## About
 
